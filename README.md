@@ -1,16 +1,26 @@
-# React + Vite
+ Connect.Pro — Умный «Четыре в ряд»
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ Что сделано
+Это переосмысление классической игры «Четыре в ряд» (Connect Four). Вместо обычного клона мы создали современное веб-приложение с фокусом на минимализм и продвинутую логику. Главная особенность — игра против искусственного интеллекта на базе алгоритма Minimax с альфа-бета отсечением, который просчитывает ходы на несколько шагов вперед.
 
-Currently, two official plugins are available:
+Ключевые:
+* 3 уровня сложности ИИ (от рандома до хардкорного Minimax).
+* Умная система подсказок оптимального хода.
+* Локальное сохранение истории матчей.
+* Строгий премиальный дизайн с поддержкой Темной и Светлой темы.
+* Полная адаптивность для мобильных устройств.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ Для кого это
+Продукт создан для любителей логических игр и интеллектуальных дуэлей, которым скучно играть в стандартные детские версии. Это отличный тренажер стратегического мышления как для взрослых, так и для детей.
 
-## React Compiler
+ Почему это ценно (Продуктовый подход)
+ Не просто написан код игры, я думал о пользователе:
+1. **Удержание (Retention):** Наличие истории матчей и уровней сложности мотивирует игрока возвращаться, чтобы отыграться или победить на уровне «Хард».
+2. **Обучение:** Кнопка «Подсказка» не просто решает задачу за игрока, она подсвечивает идеальный столбец, помогая понять логику победы.
+3. **Эстетика (UI/UX):** Чистый черно-бело-золотой интерфейс без визуального мусора не утомляет глаза и выделяет продукт на фоне сотен пестрых клонов на рынке.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Технический стек
+* Frontend: React
+* Стилизация: Tailwind CSS (подключен через CDN для мгновенного деплоя)
+* Среда разработки: GitHub Codespaces (vibe coding)
+* Деплой: Vercel
